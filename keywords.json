@@ -1,0 +1,30 @@
+{
+  "MUSIC": [
+    "μουσική",
+    "music",
+    "musique",
+    "música",
+    "musica",
+    "musik",
+    "müzik"
+  ],
+  "DJ": [
+    "dj",
+    "deejay",
+    "ντι τζέι"
+  ],
+  "LIVE_MUSIC": [
+    "ζωντανή μουσική",
+    "live music",
+    "live band",
+    "συναυλία",
+    "concert"
+  ],
+  "TV_SCREEN": [
+    "τηλεόραση",
+    "tv",
+    "television",
+    "screen",
+    "οθόνη"
+  ]
+}
